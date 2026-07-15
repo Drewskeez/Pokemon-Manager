@@ -1,0 +1,22 @@
+{
+    "1": {
+        "id": 1,
+        "name": "Zacian",
+        "level": 3,
+        "type": "Dragon",
+        "type2": "Fire"
+    },
+    "2": {
+        "id": 2,
+        "name": "Raichu",
+        "level": 100,
+        "type": "Electric"
+    },
+    "3": {
+        "id": 3,
+        "name": "Zamazenta",
+        "level": 100,
+        "type": "Ice",
+        "type2": "Water"
+    }
+}
